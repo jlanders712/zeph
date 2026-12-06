@@ -12,7 +12,11 @@ const ASSETS = [
  "fonts/Noto Sans Medium/8192-8447.pbf",
  "fonts/Noto Sans Regular/0-255.pbf",
  "fonts/Noto Sans Regular/256-511.pbf",
- "fonts/Noto Sans Regular/8192-8447.pbf"
+ "fonts/Noto Sans Regular/8192-8447.pbf",
+ "manifest.json",
+ "icon-192.png",
+ "icon-512.png"
+
 ];
 
 // Add each file separately so one missing file (e.g. lib/ not downloaded yet) doesn't break the install.
